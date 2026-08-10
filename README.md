@@ -2,7 +2,7 @@
 
 Independent implementations of a `trim(type, s)` function in **JavaScript**, **TypeScript**, and **PHP**. Each trims (or compresses) spaces in a string based on a selected mode.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-4.x%2B-3178C6?logo=typescript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4?logo=php&logoColor=white)
 ![No Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
